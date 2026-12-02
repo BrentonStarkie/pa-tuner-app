@@ -1,0 +1,14 @@
+{
+  "name": "PA Tuner",
+  "short_name": "PA Tuner",
+  "description": "Measures a PA with a reference track and proposes console EQ. Runs on the phone; nothing is uploaded.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#0d1117",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
