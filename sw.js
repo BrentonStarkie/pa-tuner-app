@@ -1,5 +1,5 @@
-const CACHE = "pa-tuner-app-10e1e2ddd42c";
-const FILES = ["./assets/index-BglCBsxM.js","./assets/index-rW_v2aG7.css","./assets/worker-C7zKFlCf.js","./icon-180.png","./icon-512.png","./index.html","./manifest.webmanifest"];
+const CACHE = "pa-tuner-app-72b0923e3156";
+const FILES = ["./assets/index-BRXptx76.js","./assets/index-rW_v2aG7.css","./assets/worker-EAXm17X0.js","./icon-180.png","./icon-512.png","./index.html","./manifest.webmanifest"];
 // The app opens offline once it has been loaded (Phase 2 plan, build step 12). The build puts two lines above
 // this one (vite.config.ts): CACHE, a name made from the built files' contents, and FILES, the list of them.
 //
